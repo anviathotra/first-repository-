@@ -1,0 +1,295 @@
+@font-face {
+    font-family:hyy;
+    src: url(./secret_code/license.txt);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    
+}
+#bg{
+    height: 100%;
+    width: 100%;
+    
+}
+#main{
+    position:absolute;
+    top: 28%;
+    left: 15%;
+    font-size: 160px;
+    font-weight: 300;
+   letter-spacing: 15px;
+    
+}
+#pic {
+    position:absolute;
+    top:28%;
+    left:44%;
+    height: 45%;
+    width: 20%;
+    transform: rotate(21deg);
+}
+h3{
+    position: absolute;
+    top:50%;
+    left: 34%;
+}
+#line2{
+    position: absolute;
+    top:50%;
+    left:58%
+}
+#heading{
+    display: flex;
+    position:absolute;
+    top:30px;
+    left: 50%;
+  gap:30px;
+  cursor: pointer;
+
+
+}
+#login{
+   position: absolute;
+   top: 30px;
+   left: 80% ;
+  padding: 10px 20px;
+ color: white;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 40%;
+  border-color: black;
+  font-size: 15px;
+}
+#signup{
+    position: absolute;
+   top: 30px;
+   left: 89% ;
+  padding: 10px 20px;
+ color: white;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 40%;
+  border-color: black;
+  font-size: 15px;
+}
+button:hover{
+    scale: 1.1;
+
+}
+#headingmin{
+    position: absolute;
+    top: 30px;
+    left:30px;
+}
+#bottom{
+    position: absolute;
+   top: 70%;
+   left: 40px;
+   font-size: 20px;
+}
+ button{
+    position: absolute;
+    top: 90%;
+    padding: 10px 40px;
+    left: 55px;
+   background-color: black;
+   color: white;
+  
+}
+.container{
+   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+#page2 {
+    background-color: black;
+    height: 200%;
+    width: 100%;
+
+  
+    
+}
+#page2  #product{
+    position: absolute;
+    top: 110%;
+    left: 40%;
+    color: white;
+}
+#page2 #pic1{
+    height: 250px;
+    width: 250px;
+background-color: black;
+    position: absolute;
+    top: 120%;
+    left: 15%;
+    border-radius: 20%;
+
+
+}
+#page2 #pic2{
+    height: 250px;
+    width: 250px;
+background-color: black;
+    position: absolute;
+    top: 120%;
+    left: 40%;
+    border-radius: 20%;
+
+
+}#page2 #pic3{
+    height: 250px;
+    width: 250px;
+background-color: black;
+    position: absolute;
+    top: 120%;
+    left: 65%;
+    border-radius: 20%;
+
+
+}
+#page2 #pic4{
+     height: 250px;
+    width: 250px;
+background-color: black;
+    position: absolute;
+    top: 174%;
+    left: 15%;
+    border-radius: 20%;
+}
+#page2 #pic5{
+     height: 250px;
+    width: 250px;
+background-color: black;
+    position: absolute;
+    top: 174%;
+    left: 40%;
+    border-radius: 20%;
+}
+#page2 #pic6{
+     height: 250px;
+    width: 250px;
+background-color: black;
+    position: absolute;
+    top: 174%;
+    left: 65%;
+    border-radius: 20%;
+}
+
+#page2 button{
+    position: absolute;
+    top: 155%;
+    left: 17%;
+    color:white;
+    background-color:transparent;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bold;
+}
+#page2 #hair{
+     position: absolute;
+    top: 155%;
+    left: 43%;
+    color: white;
+    background-color: transparent;
+    cursor: pointer
+    
+}
+#page2 #cleanser{
+     position: absolute;
+    top: 155%;
+    left: 69%;
+    color: white;
+    background-color:   transparent;
+    cursor: pointer
+    
+}
+#page2 #moisturiser{
+     position: absolute;
+    top: 209%;
+    left: 17%;
+    color: white;
+    background-color:   transparent;
+    cursor: pointer
+    
+}
+#page2 #hairrepair{
+     position: absolute;
+    top: 209%;
+    left: 41%;
+    color: white;
+    background-color:   transparent;
+    cursor: pointer
+}
+#page2 #vitaminc{
+     position: absolute;
+    top: 209%;
+    left: 69%;
+    color: white;
+    background-color:   transparent;
+    cursor: pointer
+}
+
+
+
+#page2 #box{
+   
+
+    height:100%;
+    width: 100%;
+    position: absolute;
+    top: 230%;
+    background-color: white;
+    border-radius: 30%;
+}
+#page2 #lastheading{
+    position: absolute;
+    top: 200px;
+    left: 20%;
+    color: black;
+    font-size: 50px;
+}
+#lastpage{
+    position: absolute;
+    top:260px;
+    left:20%;
+
+}
+#dropper{
+    position: absolute;
+  
+    left: 31%;
+}
+#lastimg{
+    height: 350px;
+    width: 400px;
+    position: absolute;
+    top:110px;
+    right:2%;
+
+}
+#lastserum{
+    height: 400px;
+    width: 500px;
+    position: absolute;
+    top:280px;
+    right:2px;
+
+}
+
+#page2 #shopnow{
+    position: absolute;
+    top:400px;
+    left: 28%;
+    color: white;
+    background-color: black;
+    border-radius: 50px;
+}
